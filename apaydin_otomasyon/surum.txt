@@ -13,20 +13,20 @@
 # ------------------------------------------------------------------
 
 # Herkese açık sürüm
-SURUM = 3.3
-ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.3/ApaydinOtomasyon_3.3_accde.zip
-SHA256 = f1a3d50b5ba6a82327525407d9e015d5277c7b48fdfa779aa4f9a1c2bd50a60e
-ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.3/ApaydinOtomasyon_3.3_accdb.zip
-SHA256_ACCDB = 30edd5aa9b13685d23e7f94be6ca1e98a36319564d6f36670e68225c18b6f98c
+SURUM = 3.4
+ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.4/ApaydinOtomasyon_3.4_accde.zip
+SHA256 = 008def93044b81dfd676aa1d6d7940769931531958d9603fa3a9a357ff496eda
+ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.4/ApaydinOtomasyon_3.4_accdb.zip
+SHA256_ACCDB = 38215ace345eda2d6efdc3f34506b0b3a9e9b780abf85fdd5c53864d699b2985
 ZORUNLU = hayir
-NOTLAR = Program artık tam ekran açılır | Access şeridi ve menüleri gizlendi.
+NOTLAR = Ayarlar > Cari İşlem Yönetimi: carinin tüm kayıtlarını görme ve tümüyle silme | Pencere küçülünce ekranlar ortada kalır | Güncelleme sonrası klasörde betik dosyası kalmaz
 
 # Deneme sürümü
-DENEME_SURUM = 3.3.1
-DENEME_ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.3.1/ApaydinOtomasyon_3.3.1_accde.zip
-DENEME_SHA256 = 66c5dda5b9a0c767cc5b31dc6ece1c10c37b0f47c066e5da3cfc15624578b5fb
-DENEME_ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.3.1/ApaydinOtomasyon_3.3.1_accdb.zip
-DENEME_SHA256_ACCDB = b46aabbdca4e57b8b6907b8ac557306f7dfb166ebdb9952f22556c4addae6fd6
-DENEME_ZORUNLU = hayir
-DENEME_NOTLAR = Program artık tam ekran açılır | Access şeridi ve menüleri gizlendi | Pencere küçülünce ekranlar ortada kalır
+DENEME_SURUM =
+DENEME_ADRES =
+DENEME_SHA256 =
+DENEME_ADRES_ACCDB =
+DENEME_SHA256_ACCDB =
+DENEME_ZORUNLU =
+DENEME_NOTLAR =
 DENEME_KODLAR =               # örn. AO-7K3M9P, AO-4XR2PD
