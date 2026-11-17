@@ -29,4 +29,4 @@ DENEME_ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/dow
 DENEME_SHA256_ACCDB = b46aabbdca4e57b8b6907b8ac557306f7dfb166ebdb9952f22556c4addae6fd6
 DENEME_ZORUNLU = hayir
 DENEME_NOTLAR = Program artık tam ekran açılır | Access şeridi ve menüleri gizlendi | Pencere küçülünce ekranlar ortada kalır
-DENEME_KODLAR = AO-UCJD8S               # örn. AO-7K3M9P, AO-4XR2PD
+DENEME_KODLAR =               # örn. AO-7K3M9P, AO-4XR2PD
