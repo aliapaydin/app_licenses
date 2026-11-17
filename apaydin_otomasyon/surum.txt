@@ -13,13 +13,13 @@
 # ------------------------------------------------------------------
 
 # Herkese açık sürüm
-SURUM = 3.2
-ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.2/ApaydinOtomasyon_3.2_accde.zip
-SHA256 = 49ee4ea2eeccad1b765488980fed19966b1b71e93292c4f5841f9b0bb430f937
-ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.2/ApaydinOtomasyon_3.2_accdb.zip
-SHA256_ACCDB = f00d2b87004d7e4e2869e8043003e869f2bb88a2c1a17d813a36f8f14b13864b
+SURUM = 3.3
+ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.3/ApaydinOtomasyon_3.3_accde.zip
+SHA256 = f1a3d50b5ba6a82327525407d9e015d5277c7b48fdfa779aa4f9a1c2bd50a60e
+ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.3/ApaydinOtomasyon_3.3_accdb.zip
+SHA256_ACCDB = 30edd5aa9b13685d23e7f94be6ca1e98a36319564d6f36670e68225c18b6f98c
 ZORUNLU = hayir
-NOTLAR = Mal kabulde net kg brüt/dara yazılırken anında hesaplanır | Yeni kurulumda boş veri dosyası seçeneği | Otomatik güncelleme, yedekleme, lisans kontrolü
+NOTLAR = Program artık tam ekran açılır | Access şeridi ve menüleri gizlendi.
 
 # Deneme sürümü
 DENEME_SURUM = 3.3
