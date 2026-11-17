@@ -16,5 +16,6 @@
 # ------------------------------------------------------------------
 
 HERKES = acik
+AO-HLUUHD = kapali | Test: gizli depodan kapatıldı.   # Ali - geliştirme bilgisayarı (test)
 MESAJ = Programın kullanımı durdurulmuştur. Lütfen yazılımcı ile iletişime geçin.
 ILETISIM = Yazılımcı: Ali Apaydın   •   0553 605 35 00   •   apaydin.a@gmail.com
