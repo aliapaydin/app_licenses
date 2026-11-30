@@ -22,11 +22,11 @@ ZORUNLU = evet
 NOTLAR = 7 gün kuralı tam 7 x 24 saat | Saat geri alma koruması | Program açıkken saatlik kullanım kontrolü
 
 # Deneme sürümü
-DENEME_SURUM =
-DENEME_ADRES =
-DENEME_SHA256 =
-DENEME_ADRES_ACCDB =
-DENEME_SHA256_ACCDB =
-DENEME_ZORUNLU =
-DENEME_NOTLAR =
+DENEME_SURUM = 3.6
+DENEME_ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.6/ApaydinOtomasyon_3.6_accde.zip
+DENEME_SHA256 = 52fc0b05d8f4c565f40cbbba580661a0fd552fbe11e2955f1cf5cb3ec8fb32cb
+DENEME_ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.6/ApaydinOtomasyon_3.6_accdb.zip
+DENEME_SHA256_ACCDB = d911e968efb8658daa46203b94b95a1187057ec815fde449e28ac5f78bc3d618
+DENEME_ZORUNLU = hayir
+DENEME_NOTLAR = Peşin tahsilatta ve hakyağında yuvarlama | Listelerde müşteri / parti / bidon araması | Bidon Sorgula ekranı | Hakyağı ve stok kaydındaki hata düzeltildi
 DENEME_KODLAR =               # örn. AO-7K3M9P, AO-4XR2PD
