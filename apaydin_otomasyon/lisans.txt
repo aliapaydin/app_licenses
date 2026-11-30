@@ -11,11 +11,12 @@
 #   MESAJ = ...                   Program kapalıyken gösterilecek mesaj.
 #   ILETISIM = ...                Mesajın altında gösterilecek iletişim bilgisi.
 #
-# Bu depo gizlidir; kod satırlarının yanına # ile firma adı not edebilirsiniz.
-#   Örnek:  AO-7K3M9P = acik      # Örnek Zeytinyağı, Menemen
+# BU DOSYA HERKESE AÇIKTIR. Satırların yanına müşteri / firma adı,
+# telefon veya kişisel not YAZMAYIN; yalnızca kurulum kodlarını yazın.
+# Hangi kodun kime ait olduğunu kendi bilgisayarınızda tutun.
 # ------------------------------------------------------------------
 
 HERKES = acik
-AO-HLUUHD = acik   # Ali - geliştirme bilgisayarı
+AO-HLUUHD = acik
 MESAJ = Programın kullanımı durdurulmuştur. Lütfen yazılımcı ile iletişime geçin.
 ILETISIM = Yazılımcı: Ali Apaydın   •   0553 605 35 00   •   apaydin.a@gmail.com
