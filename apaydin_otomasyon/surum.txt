@@ -22,11 +22,11 @@ ZORUNLU = hayir
 NOTLAR = Ayarlar > Cari İşlem Yönetimi: carinin tüm kayıtlarını görme ve tümüyle silme | Pencere küçülünce ekranlar ortada kalır | Güncelleme sonrası klasörde betik dosyası kalmaz
 
 # Deneme sürümü
-DENEME_SURUM =
-DENEME_ADRES =
-DENEME_SHA256 =
-DENEME_ADRES_ACCDB =
-DENEME_SHA256_ACCDB =
-DENEME_ZORUNLU =
-DENEME_NOTLAR =
-DENEME_KODLAR =               # örn. AO-7K3M9P, AO-4XR2PD
+DENEME_SURUM = 3.5
+DENEME_ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.5/ApaydinOtomasyon_3.5_accde.zip
+DENEME_SHA256 = 64c21ada473fafe195b9aba70377230041a0e39d55642b7b19767193a75b1be5
+DENEME_ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.5/ApaydinOtomasyon_3.5_accdb.zip
+DENEME_SHA256_ACCDB = 1fee648ca5b666d7e843a0d2a506be64588cff9c43c832a471ec390b95bfbedd
+DENEME_ZORUNLU = hayir
+DENEME_NOTLAR = Lisans ve güncelleme dosyaları anahtarsız okunur | İnternet yokken açılış uzamaz
+DENEME_KODLAR = AO-UCJD8S               # örn. AO-7K3M9P, AO-4XR2PD
