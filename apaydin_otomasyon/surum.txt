@@ -13,20 +13,20 @@
 # ------------------------------------------------------------------
 
 # Herkese açık sürüm
-SURUM = 3.4
-ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.4/ApaydinOtomasyon_3.4_accde.zip
-SHA256 = 008def93044b81dfd676aa1d6d7940769931531958d9603fa3a9a357ff496eda
-ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.4/ApaydinOtomasyon_3.4_accdb.zip
-SHA256_ACCDB = 38215ace345eda2d6efdc3f34506b0b3a9e9b780abf85fdd5c53864d699b2985
-ZORUNLU = hayir
-NOTLAR = Ayarlar > Cari İşlem Yönetimi: carinin tüm kayıtlarını görme ve tümüyle silme | Pencere küçülünce ekranlar ortada kalır | Güncelleme sonrası klasörde betik dosyası kalmaz
+SURUM = 3.5.2
+ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.5.2/ApaydinOtomasyon_3.5.2_accde.zip
+SHA256 = 07038511c2e80953a04b3bd67718948b4843e0d7e01705bf6d8bb5266dcdaac9
+ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.5.2/ApaydinOtomasyon_3.5.2_accdb.zip
+SHA256_ACCDB = dba20a1ab393f7d3f32218a7f1ff159d6a7c8e6b62827409c40b468777e64a67
+ZORUNLU = evet
+NOTLAR = Lisans ve güncelleme dosyaları anahtarsız okunur | Ana menüdeki sürüm yazısı düzeltildi | Program her zaman kendi klasöründeki veriye bağlanır
 
 # Deneme sürümü
-DENEME_SURUM = 3.5.2
-DENEME_ADRES = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.5.2/ApaydinOtomasyon_3.5.2_accde.zip
-DENEME_SHA256 = 07038511c2e80953a04b3bd67718948b4843e0d7e01705bf6d8bb5266dcdaac9
-DENEME_ADRES_ACCDB = https://github.com/aliapaydin/ApaydinOtomasyon/releases/download/v3.5.2/ApaydinOtomasyon_3.5.2_accdb.zip
-DENEME_SHA256_ACCDB = dba20a1ab393f7d3f32218a7f1ff159d6a7c8e6b62827409c40b468777e64a67
-DENEME_ZORUNLU = hayir
-DENEME_NOTLAR = Lisans ve güncelleme dosyaları anahtarsız okunur | Ana menüdeki sürüm yazısı düzeltildi | Program her zaman kendi klasöründeki veriye bağlanır
-DENEME_KODLAR = AO-UCJD8S               # örn. AO-7K3M9P, AO-4XR2PD
+DENEME_SURUM =
+DENEME_ADRES =
+DENEME_SHA256 =
+DENEME_ADRES_ACCDB =
+DENEME_SHA256_ACCDB =
+DENEME_ZORUNLU =
+DENEME_NOTLAR =
+DENEME_KODLAR =               # örn. AO-7K3M9P, AO-4XR2PD
